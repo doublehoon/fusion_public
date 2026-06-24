@@ -1,0 +1,4 @@
+{
+  "name": "example-no-folds",
+  "command": "java -Xss1g -Xmx4g -jar gobra/target/scala-2.13/gobra.jar -i __TARGET__ -I . --onlyFilesWithHeader -m github.com/example/fusion/example --experimentalFriendClauses"
+}
